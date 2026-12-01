@@ -7,8 +7,8 @@ self.addEventListener('push', e => {
   e.waitUntil(self.registration.showNotification(d.title || '駅伝記録', {
     body: d.body || '',
     tag: d.tag || undefined,
-    icon: 'icon-192.png?v=4',
-    badge: 'icon-192.png?v=4',
+    icon: 'icon-192.png?v=5',
+    badge: 'icon-192.png?v=5',
     vibrate: [200, 100, 200],
     data: { url: './' }
   }));
