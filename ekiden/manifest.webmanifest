@@ -1,6 +1,6 @@
 {
-  "name": "駅伝記録（愛知教育大学 陸上競技部）",
-  "short_name": "駅伝記録",
+  "name": "駅伝速報・計測（愛知教育大学 陸上競技部）",
+  "short_name": "駅伝速報・計測",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
